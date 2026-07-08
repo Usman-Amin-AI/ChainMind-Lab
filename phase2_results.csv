@@ -1,0 +1,9 @@
+question,variant,generated,relevance,faithfulness,recall,ragas_score
+What is RAG?,basic,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+What is RAG?,rag_token,RR. Doc 0. // what is rag?,0.46809422969818115,0.0,0.0,0.0
+What is RAG?,rag_sequence,The's' in the.The newss...TheTheTheTheTheTheTheTheuTheuuuuuuuuenuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu,0.0313146747648716,0.4114258885383606,0.03333333333333333,0.26018886645634964
+What is RAG?,raft,a recursive recursive recursive recursive re,0.039812348783016205,0.0,0.03333333333333333,0.013333333333333334
+How does RAG-Token differ from RAG-Sequence?,basic,RAG-Token performs token-level generation while attending to retrieved passages,0.8840973973274231,0.9665857553482056,0.26666666666666666,0.68661811987559
+How does RAG-Token differ from RAG-Sequence?,rag_token,L. Doc 1 / RAG-Token performs token-level generation. Doc 2 / R,0.7205657958984375,0.0,0.1,0.04000000000000001
+How does RAG-Token differ from RAG-Sequence?,rag_sequence,"The.In the U In the Trumpsssssssss""""""""""""""""""""""""In""""""In""In""""InIn""InInInInInInInInInInInInIn In In In In In In In In In In In In In In In In In In In In a In In a In",0.048877913504838943,0.5647078156471252,0.06666666666666667,0.3654913560549418
+How does RAG-Token differ from RAG-Sequence?,raft,Using retrieved context: RAG-Sequence retrieves context first and then generate,0.7489445805549622,0.9710737466812134,0.26666666666666666,0.6893109146753947

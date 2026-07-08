@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: chainmindlab
+Version: 0.1.0
+Summary: Reusable RAG variants, evaluation harnesses, and LangGraph agents.
+Author: ChainMind Lab
+Requires-Dist: langchain>=0.2.0
+Requires-Dist: langchain-community>=0.2.0
+Requires-Dist: langchain-openai>=0.1.0
+Requires-Dist: langchain-huggingface>=0.0.3
+Requires-Dist: langchain-qdrant>=0.1.0
+Requires-Dist: langgraph>=0.1.0
+Requires-Dist: chromadb>=0.5.0
+Requires-Dist: qdrant-client>=1.9.0
+Requires-Dist: faiss-cpu>=1.8.0
+Requires-Dist: sentence-transformers>=3.0.0
+Requires-Dist: transformers>=4.40.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: datasets>=2.19.0

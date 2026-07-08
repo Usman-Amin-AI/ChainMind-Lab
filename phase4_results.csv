@@ -1,0 +1,13 @@
+question,variant,generated,relevance,faithfulness,recall,ragas_score
+What is RAG?,FAISS_HF_mpnet,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,FAISS_HF_mpnet,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
+What is RAG?,Chroma_HF_mpnet,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,Chroma_HF_mpnet,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
+What is RAG?,Qdrant_HF_mpnet,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,Qdrant_HF_mpnet,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
+What is RAG?,FAISS_HF_bge_small,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,FAISS_HF_bge_small,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
+What is RAG?,Chroma_HF_bge_small,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,Chroma_HF_bge_small,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
+What is RAG?,Qdrant_HF_bge_small,combines retrieval and generation to answer questions using external documents,0.8390167951583862,0.823966920375824,0.3,0.6143801522254944
+How does RAG-Token differ from RAG-Sequence?,Qdrant_HF_bge_small,performs token-level generation while attending to retrieved passages,0.6874040961265564,0.0,0.23333333333333334,0.09333333333333334
