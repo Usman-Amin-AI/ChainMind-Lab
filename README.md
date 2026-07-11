@@ -10,7 +10,7 @@ We developed and benchmarked multiple RAG paradigms on a targeted dataset. The g
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Usman-Amin-AI/ChainMind-Lab.git
 cd chainmind-lab
 
 # Install in editable mode
