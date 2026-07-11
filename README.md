@@ -23,7 +23,7 @@ See the `examples/` directory for Jupyter Notebooks demonstrating how to use the
 
 ## Benchmark Results
 
-### Phase 2: RAG Strategy Comparison
+### RAG Strategy Comparison
 We tested four main paradigms:
 - **Basic RAG**: Standard dense retrieval followed by an LLM prompt.
 - **RAG-Token**: The model marginalizes over retrieved documents at the token level during generation.
@@ -39,7 +39,7 @@ We tested four main paradigms:
 
 **Conclusion**: Basic RAG heavily outperformed the other implementations out-of-the-box. Token/Sequence-level RAG models severely hallucinated without extensive fine-tuning. RAFT showed promise but had high variance.
 
-### Phase 4: Vector Store & Embedding Comparison
+### Vector Store & Embedding Comparison
 We substituted FAISS, Chroma, and Qdrant, alongside `mpnet-base` and `bge-small` embeddings. 
 **Finding**: Because our experimental knowledge base was small, **every combination retrieved identical top-K documents, resulting in perfectly identical evaluation scores**.
 
